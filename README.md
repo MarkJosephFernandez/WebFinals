@@ -15,7 +15,7 @@ Then visit `http://127.0.0.1:4173`.
 - `portfolio/blog.html`: searchable coursework notes with topic shortcuts that reset the active search.
 - `portfolio/contact.html`: LinkedIn, GitHub, Instagram, and Facebook.
 - `css/style.css`: core layout, accessibility, and responsive styles.
-- `css/refinements.css`: shared visual refinements and layouts for the portrait introduction, portfolio overview, and gallery controls.
+- `css/refinements.css`: the shared editorial design, with warm neutrals, terracotta accents, serif highlights, portrait treatments, and responsive project and certificate galleries.
 - `script/script.js`: shared navigation, filters, gallery, search, and reduced-motion-aware entrances.
 
 Update the HTML files to change content. The gallery uses optimized WebP images; the original images remain in `images/`. Fonts load from Google Fonts with local fallbacks. Navigation, project descriptions, and reading content remain usable without JavaScript. Animations respect reduced-motion preferences.
