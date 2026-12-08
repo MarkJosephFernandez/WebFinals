@@ -429,7 +429,7 @@ button {
   width:100%;
   aspect-ratio:1/1.12;
   object-fit:cover;
-  filter:grayscale(1);
+  filter:none;
   background:#b8beac
 }
 
@@ -975,7 +975,7 @@ button {
 
 .about-portrait img {
   width:100%;
-  filter:grayscale(1)
+  filter:none
 }
 
 .about-portrait figcaption {
